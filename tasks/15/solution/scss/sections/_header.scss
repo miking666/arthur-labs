@@ -1,0 +1,68 @@
+@use '../variables' as *;
+@use '../mixins' as *;
+
+// БЭМ: .header__inner, .header__logo, .header__nav, .header__nav-link, .header__cta
+.header {
+  background: $color-white;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
+  &__inner {
+    @include container;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 72px;
+  }
+
+  &__logo {
+    display: flex;
+    align-items: center;
+    gap: $gap-sm;
+    text-decoration: none;
+
+    &-icon { font-size: 28px; }
+
+    &-text {
+      font-size: $font-size-lg;
+      font-weight: 700;
+      color: $color-primary;
+      letter-spacing: -0.5px;
+    }
+  }
+
+  &__nav {
+    display: flex;
+    gap: $gap-lg;
+    list-style: none;
+
+    @media (max-width: $bp-md) {
+      display: none;
+    }
+  }
+
+  &__nav-link {
+    color: $color-text;
+    text-decoration: none;
+    font-size: $font-size-base;
+    font-weight: 500;
+
+    &:hover { color: $color-primary; }
+
+    &.is-active {
+      color: $color-primary;
+      font-weight: 700;
+    }
+  }
+
+  &__cta {
+    @include btn;
+
+    @media (max-width: $bp-md) {
+      padding: 10px 20px;
+      font-size: $font-size-sm;
+    }
+  }
+}

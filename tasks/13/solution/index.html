@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кот-хакер</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="your-character">
+    <div class="character-emoji">🐱‍💻</div>
+  </div>
+
+  <div class="container">
+    <h1 class="character-name">Кот-хакер</h1>
+    <p class="character-desc">Элитный хакер в кошачьем теле. Взламывает серверы лапой.</p>
+
+    <div class="states">
+      <div class="state" id="water">
+        <div class="name">Вода</div>
+        <span class="count"></span>
+      </div>
+      <div class="state" id="food">
+        <div class="name">Еда</div>
+        <span class="count"></span>
+      </div>
+      <div class="state" id="energy">
+        <div class="name">Энергия</div>
+        <span class="count"></span>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button class="action" id="drink">Выпить</button>
+      <button class="action" id="eat">Поесть</button>
+      <button class="action" id="rest">Отдохнуть</button>
+      <button class="action" id="pause">Пауза</button>
+    </div>
+
+    <ul id="log"></ul>
+
+    <div class="alert">Кот-хакер умер... Перезагрузите страницу, чтобы начать сначала</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

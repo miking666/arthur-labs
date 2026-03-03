@@ -1,0 +1,80 @@
+@use '../variables' as *;
+@use '../mixins' as *;
+@use 'sass:list';
+
+// Усложнение @each — генерация классов badge по карте категорий
+$tea-categories: (
+  "green":  (#2d5a27, #e8f5e3),
+  "black":  (#1a0a00, #f5e6d3),
+  "herbal": (#6b8e23, #f0f5e0),
+  "white":  (#8b7355, #f9f6f0),
+  "oolong": (#c17f24, #fdf3e0),
+);
+
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 100px;
+  font-size: $font-size-sm;
+  font-weight: 600;
+}
+
+@each $name, $colors in $tea-categories {
+  .badge--#{$name} {
+    background: list.nth($colors, 2);
+    color: list.nth($colors, 1);
+    border: 1px solid rgba(list.nth($colors, 1), 0.3);
+  }
+}
+
+// БЭМ: .catalog__inner, .catalog__header, .catalog__grid, .catalog__item
+.catalog {
+  padding: $gap-xl 0;
+  background: $color-bg;
+
+  &__inner { @include container; }
+
+  &__header {
+    text-align: center;
+    margin-bottom: $gap-xl;
+  }
+
+  &__title {
+    font-size: $font-size-xl;
+    font-weight: 700;
+    color: $color-text;
+    margin-bottom: $gap-sm;
+  }
+
+  &__subtitle {
+    color: $color-text-muted;
+    font-size: $font-size-lg;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: $gap-md;
+
+    @media (max-width: $bp-lg) { grid-template-columns: repeat(3, 1fr); }
+    @media (max-width: $bp-md) { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  &__item {
+    @include card;
+    padding: $gap-lg $gap-md;
+    text-align: center;
+    cursor: pointer;
+
+    &-icon {
+      font-size: 48px;
+      margin-bottom: $gap-sm;
+    }
+
+    &-name {
+      font-weight: 600;
+      color: $color-text;
+      margin-bottom: $gap-sm;
+    }
+  }
+}

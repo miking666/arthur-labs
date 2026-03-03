@@ -1,0 +1,107 @@
+@use '../variables' as *;
+@use '../mixins' as *;
+
+.footer {
+  background: #1a1a1a;
+  color: rgba($color-white, 0.7);
+  padding: $gap-xl 0 $gap-lg;
+
+  &__inner { @include container; }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: $gap-xl;
+    margin-bottom: $gap-xl;
+
+    @media (max-width: $bp-lg) { grid-template-columns: 1fr 1fr; }
+    @media (max-width: $bp-md) { grid-template-columns: 1fr; }
+  }
+
+  &__brand {
+    &-logo {
+      font-size: $font-size-xl;
+      font-weight: 700;
+      color: $color-white;
+      margin-bottom: $gap-md;
+      display: flex;
+      align-items: center;
+      gap: $gap-sm;
+    }
+
+    &-desc {
+      font-size: $font-size-sm;
+      line-height: 1.6;
+      margin-bottom: $gap-md;
+    }
+
+    &-social {
+      display: flex;
+      gap: $gap-sm;
+    }
+
+    &-social-link {
+      width: 36px;
+      height: 36px;
+      background: rgba($color-white, 0.1);
+      border-radius: $radius-sm;
+      @include flex-center;
+      text-decoration: none;
+      font-size: 18px;
+      transition: background 0.2s;
+
+      &:hover { background: $color-primary; }
+    }
+  }
+
+  &__col-title {
+    color: $color-white;
+    font-weight: 700;
+    margin-bottom: $gap-md;
+    font-size: $font-size-base;
+  }
+
+  &__links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: $gap-sm;
+  }
+
+  &__link {
+    color: rgba($color-white, 0.6);
+    text-decoration: none;
+    font-size: $font-size-sm;
+
+    &:hover { color: $color-white; }
+  }
+
+  &__bottom {
+    border-top: 1px solid rgba($color-white, 0.1);
+    padding-top: $gap-lg;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: $font-size-sm;
+
+    @media (max-width: $bp-md) {
+      flex-direction: column;
+      gap: $gap-md;
+      text-align: center;
+    }
+  }
+
+  &__copyright { color: rgba($color-white, 0.4); }
+
+  &__bottom-links {
+    display: flex;
+    gap: $gap-lg;
+  }
+
+  &__bottom-link {
+    color: rgba($color-white, 0.4);
+    text-decoration: none;
+
+    &:hover { color: $color-white; }
+  }
+}

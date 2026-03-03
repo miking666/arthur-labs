@@ -1,0 +1,86 @@
+@use '../variables' as *;
+@use '../mixins' as *;
+
+.subscribe {
+  padding: $gap-xl 0;
+  background: $color-primary;
+
+  &__inner {
+    @include container;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: $gap-xl;
+    align-items: center;
+
+    @media (max-width: $bp-md) {
+      grid-template-columns: 1fr;
+      text-align: center;
+    }
+  }
+
+  &__tag {
+    font-size: $font-size-sm;
+    color: rgba($color-white, 0.7);
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: $gap-sm;
+  }
+
+  &__title {
+    font-size: $font-size-xl;
+    font-weight: 700;
+    color: $color-white;
+    margin-bottom: $gap-md;
+    line-height: 1.2;
+  }
+
+  &__desc {
+    color: rgba($color-white, 0.8);
+    font-size: $font-size-base;
+    line-height: 1.6;
+  }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    gap: $gap-md;
+  }
+
+  &__input {
+    padding: 16px 20px;
+    border: none;
+    border-radius: $radius-sm;
+    font-size: $font-size-base;
+    background: rgba($color-white, 0.15);
+    color: $color-white;
+    outline: none;
+
+    &::placeholder { color: rgba($color-white, 0.5); }
+
+    &:focus {
+      outline: 2px solid rgba($color-white, 0.5);
+      background: rgba($color-white, 0.2);
+    }
+  }
+
+  &__btn {
+    padding: 16px 20px;
+    border: none;
+    border-radius: $radius-sm;
+    font-size: $font-size-base;
+    font-weight: 700;
+    cursor: pointer;
+    background: $color-white;
+    color: $color-primary;
+    transition: background 0.2s;
+
+    &:hover { background: rgba($color-white, 0.9); }
+  }
+
+  &__note {
+    font-size: $font-size-sm;
+    color: rgba($color-white, 0.6);
+    text-align: center;
+  }
+}

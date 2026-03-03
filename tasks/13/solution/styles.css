@@ -1,0 +1,157 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #0d1117;
+  color: #e6edf3;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  min-height: 100vh;
+  padding: 20px 0 40px;
+}
+
+.your-character {
+  text-align: center;
+  margin: 30px 0 10px;
+}
+
+.character-emoji {
+  font-size: 120px;
+  line-height: 1;
+  user-select: none;
+}
+
+.container {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.character-name {
+  color: #58a6ff;
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.character-desc {
+  color: #8b949e;
+  text-align: center;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+/* Статы */
+.states {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.state {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 12px;
+  padding: 15px 25px;
+  text-align: center;
+  min-width: 100px;
+}
+
+.state .name {
+  color: #8b949e;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 5px;
+}
+
+.state .count {
+  font-size: 28px;
+  font-weight: bold;
+  color: #e6edf3;
+  transition: color 0.3s;
+}
+
+/* Кнопки действий */
+.actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.action {
+  background: #238636;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.action:hover {
+  background: #2ea043;
+}
+
+.action:disabled {
+  background: #444;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+#pause {
+  background: #1f6feb;
+}
+
+#pause:hover:not(:disabled) {
+  background: #388bfd;
+}
+
+/* Лог */
+#log {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  padding: 10px;
+  list-style: none;
+  max-height: 200px;
+  overflow-y: auto;
+  margin: 10px 0;
+}
+
+#log li {
+  color: #8b949e;
+  font-size: 13px;
+  padding: 3px 0;
+  border-bottom: 1px solid #21262d;
+}
+
+#log li:last-child {
+  border-bottom: none;
+}
+
+/* Алерт о смерти */
+.alert {
+  display: none;
+  background: #da3633;
+  color: #ffffff;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  margin-top: 20px;
+  font-weight: bold;
+  animation: pulse 1s ease-in-out infinite alternate;
+}
+
+@keyframes pulse {
+  from { opacity: 1; }
+  to   { opacity: 0.75; }
+}

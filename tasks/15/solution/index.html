@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ЧайХаус — Элитный чай со всего мира</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="#" class="header__logo">
+        <span class="header__logo-icon">🍵</span>
+        <span class="header__logo-text">ЧайХаус</span>
+      </a>
+      <nav>
+        <ul class="header__nav">
+          <li><a href="#catalog" class="header__nav-link is-active">Каталог</a></li>
+          <li><a href="#products" class="header__nav-link">Товары</a></li>
+          <li><a href="#subscribe" class="header__nav-link">Подписка</a></li>
+          <li><a href="#footer" class="header__nav-link">Контакты</a></li>
+        </ul>
+      </nav>
+      <a href="#" class="header__cta">Корзина 🛒</a>
+    </div>
+  </header>
+
+  <!-- HERO / MAINSCREEN -->
+  <section class="hero">
+    <div class="hero__inner">
+      <div class="hero__content">
+        <span class="hero__badge">🌿 Прямые поставки</span>
+        <h1 class="hero__title">
+          Лучший чай<br><span>со всего мира</span>
+        </h1>
+        <p class="hero__desc">
+          Более 200 сортов чая из Китая, Японии, Индии и Цейлона.
+          Свежий сбор, бережная упаковка, быстрая доставка.
+        </p>
+        <div class="hero__actions">
+          <a href="#products" class="hero__btn">Выбрать чай</a>
+          <a href="#catalog" class="hero__btn-outline">Все категории</a>
+        </div>
+        <div class="hero__stats">
+          <div class="hero__stat">
+            <div class="hero__stat-value">200+</div>
+            <div class="hero__stat-label">Сортов чая</div>
+          </div>
+          <div class="hero__stat">
+            <div class="hero__stat-value">15</div>
+            <div class="hero__stat-label">Стран происхождения</div>
+          </div>
+          <div class="hero__stat">
+            <div class="hero__stat-value">4.9★</div>
+            <div class="hero__stat-label">Средняя оценка</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero__image">🍵</div>
+    </div>
+  </section>
+
+  <!-- CATALOG -->
+  <section class="catalog" id="catalog">
+    <div class="catalog__inner">
+      <div class="catalog__header">
+        <h2 class="catalog__title">Категории чая</h2>
+        <p class="catalog__subtitle">Найдите свой идеальный чай</p>
+      </div>
+      <div class="catalog__grid">
+        <div class="catalog__item">
+          <div class="catalog__item-icon">🟢</div>
+          <div class="catalog__item-name">Зелёный чай</div>
+          <span class="badge badge--green">48 товаров</span>
+        </div>
+        <div class="catalog__item">
+          <div class="catalog__item-icon">🟤</div>
+          <div class="catalog__item-name">Чёрный чай</div>
+          <span class="badge badge--black">62 товара</span>
+        </div>
+        <div class="catalog__item">
+          <div class="catalog__item-icon">🌿</div>
+          <div class="catalog__item-name">Травяной чай</div>
+          <span class="badge badge--herbal">35 товаров</span>
+        </div>
+        <div class="catalog__item">
+          <div class="catalog__item-icon">⚪</div>
+          <div class="catalog__item-name">Белый чай</div>
+          <span class="badge badge--white">24 товара</span>
+        </div>
+        <div class="catalog__item">
+          <div class="catalog__item-icon">🟠</div>
+          <div class="catalog__item-name">Улун</div>
+          <span class="badge badge--oolong">31 товар</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS / CARDS -->
+  <section class="products" id="products">
+    <div class="products__inner">
+      <div class="products__header">
+        <h2 class="products__title">Популярные товары</h2>
+        <a href="#" class="products__link">Смотреть все →</a>
+      </div>
+      <div class="products__grid">
+
+        <div class="product-card">
+          <div class="product-card__image">🍃</div>
+          <div class="product-card__body">
+            <div class="product-card__badges">
+              <span class="badge badge--green">Зелёный</span>
+            </div>
+            <h3 class="product-card__name">Сенча Премиум</h3>
+            <p class="product-card__origin">🇯🇵 Япония, Shizuoka</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">890 ₽</span>
+              <button class="product-card__btn">В корзину</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-card__image">🫖</div>
+          <div class="product-card__body">
+            <div class="product-card__badges">
+              <span class="badge badge--black">Чёрный</span>
+            </div>
+            <h3 class="product-card__name">Дарджилинг First Flush</h3>
+            <p class="product-card__origin">🇮🇳 Индия, Darjeeling</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">1 290 ₽</span>
+              <button class="product-card__btn">В корзину</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-card__image">🌸</div>
+          <div class="product-card__body">
+            <div class="product-card__badges">
+              <span class="badge badge--white">Белый</span>
+            </div>
+            <h3 class="product-card__name">Белый Пион Bai Mudan</h3>
+            <p class="product-card__origin">🇨🇳 Китай, Fujian</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">1 650 ₽</span>
+              <button class="product-card__btn">В корзину</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-card__image">🍵</div>
+          <div class="product-card__body">
+            <div class="product-card__badges">
+              <span class="badge badge--oolong">Улун</span>
+            </div>
+            <h3 class="product-card__name">Те Гуань Инь</h3>
+            <p class="product-card__origin">🇨🇳 Китай, Anxi</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">1 100 ₽</span>
+              <button class="product-card__btn">В корзину</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBSCRIBE -->
+  <section class="subscribe" id="subscribe">
+    <div class="subscribe__inner">
+      <div class="subscribe__content">
+        <p class="subscribe__tag">✉️ Рассылка</p>
+        <h2 class="subscribe__title">Первым узнавай о новинках и скидках</h2>
+        <p class="subscribe__desc">
+          Подпишись на рассылку и получи скидку 10% на первый заказ.
+          Только полезное — новые сорта, сезонные предложения, советы по заварке.
+        </p>
+      </div>
+      <form class="subscribe__form">
+        <input class="subscribe__input" type="text" placeholder="Ваше имя">
+        <input class="subscribe__input" type="email" placeholder="Email адрес">
+        <button class="subscribe__btn" type="submit">Подписаться и получить скидку 10%</button>
+        <p class="subscribe__note">Без спама. Отписаться можно в любой момент.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="footer">
+    <div class="footer__inner">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__brand-logo">🍵 ЧайХаус</div>
+          <p class="footer__brand-desc">
+            Элитный чай со всего мира с 2018 года.
+            Прямые поставки от проверенных плантаций.
+          </p>
+          <div class="footer__brand-social">
+            <a href="#" class="footer__brand-social-link">📘</a>
+            <a href="#" class="footer__brand-social-link">📸</a>
+            <a href="#" class="footer__brand-social-link">💬</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__col-title">Каталог</h4>
+          <ul class="footer__links">
+            <li><a href="#" class="footer__link">Зелёный чай</a></li>
+            <li><a href="#" class="footer__link">Чёрный чай</a></li>
+            <li><a href="#" class="footer__link">Белый чай</a></li>
+            <li><a href="#" class="footer__link">Улун</a></li>
+            <li><a href="#" class="footer__link">Травяной чай</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__col-title">Покупателям</h4>
+          <ul class="footer__links">
+            <li><a href="#" class="footer__link">Доставка</a></li>
+            <li><a href="#" class="footer__link">Оплата</a></li>
+            <li><a href="#" class="footer__link">Возврат</a></li>
+            <li><a href="#" class="footer__link">Программа лояльности</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__col-title">Контакты</h4>
+          <ul class="footer__links">
+            <li><a href="#" class="footer__link">📍 Москва, ул. Чайная, 12</a></li>
+            <li><a href="#" class="footer__link">📞 +7 (495) 123-45-67</a></li>
+            <li><a href="#" class="footer__link">✉️ hello@chayhaus.ru</a></li>
+            <li><a href="#" class="footer__link">⏰ Пн–Пт 9:00–20:00</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span class="footer__copyright">© 2025 ЧайХаус. Все права защищены.</span>
+        <div class="footer__bottom-links">
+          <a href="#" class="footer__bottom-link">Политика конфиденциальности</a>
+          <a href="#" class="footer__bottom-link">Пользовательское соглашение</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

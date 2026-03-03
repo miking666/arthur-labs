@@ -1,0 +1,103 @@
+@use '../variables' as *;
+@use '../mixins' as *;
+
+.hero {
+  background: linear-gradient(135deg, #f0ebe0 0%, #e8f0e0 100%);
+  padding: $gap-xl 0;
+
+  &__inner {
+    @include container;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: $gap-xl;
+    align-items: center;
+
+    @media (max-width: $bp-md) {
+      grid-template-columns: 1fr;
+      text-align: center;
+    }
+  }
+
+  &__badge {
+    display: inline-block;
+    background: $color-primary;
+    color: $color-white;
+    padding: 6px 14px;
+    border-radius: 100px;
+    font-size: $font-size-sm;
+    font-weight: 600;
+    margin-bottom: $gap-md;
+    letter-spacing: 0.5px;
+  }
+
+  &__title {
+    font-size: $font-size-hero;
+    font-weight: 800;
+    color: $color-text;
+    line-height: 1.1;
+    margin-bottom: $gap-md;
+
+    span { color: $color-primary; }
+
+    @media (max-width: $bp-md) {
+      font-size: $font-size-xl;
+    }
+  }
+
+  &__desc {
+    font-size: $font-size-lg;
+    color: $color-text-muted;
+    line-height: 1.6;
+    margin-bottom: $gap-lg;
+  }
+
+  &__actions {
+    display: flex;
+    gap: $gap-md;
+
+    @media (max-width: $bp-md) {
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+  }
+
+  &__btn { @include btn; }
+
+  &__btn-outline {
+    @include btn(transparent, $color-primary);
+    border-color: $color-primary;
+
+    &:hover {
+      background: $color-primary;
+      color: $color-white;
+    }
+  }
+
+  &__image {
+    @include flex-center;
+    font-size: 180px;
+
+    @media (max-width: $bp-md) { font-size: 100px; }
+  }
+
+  &__stats {
+    display: flex;
+    gap: $gap-lg;
+    margin-top: $gap-lg;
+
+    @media (max-width: $bp-md) { justify-content: center; }
+  }
+
+  &__stat {
+    &-value {
+      font-size: $font-size-xl;
+      font-weight: 700;
+      color: $color-primary;
+    }
+
+    &-label {
+      font-size: $font-size-sm;
+      color: $color-text-muted;
+    }
+  }
+}
